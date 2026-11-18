@@ -1,5 +1,31 @@
 <?xml version="1.0" encoding="utf-8"?>
 <resources>
+    <!-- Primary Stitch Navy Blue Palette -->
+    <color name="primary_blue">#254E9B</color>
+    <color name="primary_blue_dark">#1A3873</color>
+    <color name="primary_blue_light">#EBF1FC</color>
+    <color name="accent_blue">#3B82F6</color>
+
+    <!-- Background & Surface -->
+    <color name="bg_screen">#F4F6FA</color>
+    <color name="surface_white">#FFFFFF</color>
+    <color name="card_stroke">#E2E8F0</color>
+
+    <!-- Text Colors -->
+    <color name="text_primary">#1E293B</color>
+    <color name="text_secondary">#64748B</color>
+    <color name="text_hint">#94A3B8</color>
+
+    <!-- Status Badges (Pending, Confirmed, Cancelled & Pain Level) -->
+    <color name="status_pending_bg">#FEF3C7</color>
+    <color name="status_pending_text">#D97706</color>
+
+    <color name="status_confirmed_bg">#DCFCE7</color>
+    <color name="status_confirmed_text">#16A34A</color>
+
+    <color name="status_cancelled_bg">#FEE2E2</color>
+    <color name="status_cancelled_text">#DC2626</color>
+
     <color name="black">#FF000000</color>
     <color name="white">#FFFFFFFF</color>
 </resources>
