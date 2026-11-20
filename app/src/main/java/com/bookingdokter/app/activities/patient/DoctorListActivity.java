@@ -1,0 +1,153 @@
+package com.bookingdokter.app.activities.patient;
+
+import android.content.Intent;
+import android.os.Bundle;
+import android.text.Editable;
+import android.text.TextWatcher;
+import android.view.Gravity;
+import android.view.View;
+import android.widget.EditText;
+import android.widget.LinearLayout;
+import android.widget.TextView;
+import androidx.appcompat.app.AppCompatActivity;
+import androidx.core.content.ContextCompat;
+import androidx.recyclerview.widget.LinearLayoutManager;
+import androidx.recyclerview.widget.RecyclerView;
+import com.bookingdokter.app.R;
+import com.bookingdokter.app.adapters.DoctorAdapter;
+import com.bookingdokter.app.models.Doctor;
+import com.bookingdokter.app.models.Specialty;
+import com.bookingdokter.app.repositories.DoctorRepository;
+import com.bookingdokter.app.repositories.SpecialtyRepository;
+import com.bookingdokter.app.utils.SessionManager;
+import java.util.List;
+
+public class DoctorListActivity extends AppCompatActivity {
+
+    private TextView btnBack, tvEmpty;
+    private EditText etSearch;
+    private LinearLayout layoutFilterTabs;
+    private RecyclerView rvDoctors;
+
+    private DoctorRepository doctorRepository;
+    private SpecialtyRepository specialtyRepository;
+    private DoctorAdapter adapter;
+
+    private Integer selectedSpecialtyId = null;
+
+    @Override
+    protected void onCreate(Bundle savedInstanceState) {
+        super.onCreate(savedInstanceState);
+
+        SessionManager sessionManager = new SessionManager(this);
+        if (!sessionManager.isLoggedIn() || !"PATIENT".equals(sessionManager.getRole())) {
+            finish();
+            return;
+        }
+
+        setContentView(R.layout.activity_doctor_list);
+
+        int incomingSpecId = getIntent().getIntExtra("specialty_id", -1);
+        if (incomingSpecId > 0) {
+            selectedSpecialtyId = incomingSpecId;
+        }
+
+        doctorRepository = new DoctorRepository(this);
+        specialtyRepository = new SpecialtyRepository(this);
+
+        btnBack = findViewById(R.id.btnBackDoctorList);
+        tvEmpty = findViewById(R.id.tvEmptyDoctorList);
+        etSearch = findViewById(R.id.etSearchDoctorPatient);
+        layoutFilterTabs = findViewById(R.id.layoutSpecialtyFilterTabs);
+        rvDoctors = findViewById(R.id.rvDoctorListPatient);
+
+        rvDoctors.setLayoutManager(new LinearLayoutManager(this));
+        adapter = new DoctorAdapter(
+                doctorRepository.getDoctors(true, selectedSpecialtyId, ""),
+                false,
+                new DoctorAdapter.OnDoctorActionListener() {
+                    @Override
+                    public void onBookClick(Doctor doctor) {
+                        Intent intent = new Intent(DoctorListActivity.this, BookingActivity.class);
+                        intent.putExtra("doctor_id", doctor.getDoctorId());
+                        startActivity(intent);
+                    }
+
+                    @Override
+                    public void onEditClick(Doctor doctor) {
+                    }
+
+                    @Override
+                    public void onScheduleClick(Doctor doctor) {
+                    }
+                }
+        );
+        rvDoctors.setAdapter(adapter);
+
+        renderFilterTabs();
+        refreshDoctorList();
+
+        btnBack.setOnClickListener(v -> finish());
+        etSearch.addTextChangedListener(new TextWatcher() {
+            @Override
+            public void beforeTextChanged(CharSequence s, int start, int count, int after) {}
+
+            @Override
+            public void onTextChanged(CharSequence s, int start, int before, int count) {
+                refreshDoctorList();
+            }
+
+            @Override
+            public void afterTextChanged(Editable s) {}
+        });
+    }
+
+    private void renderFilterTabs() {
+        layoutFilterTabs.removeAllViews();
+        addFilterTab(null, "All");
+
+        List<Specialty> specialties = specialtyRepository.getAllSpecialties(true);
+        for (Specialty spec : specialties) {
+            addFilterTab(spec.getSpecialtyId(), spec.getSpecialtyName());
+        }
+    }
+
+    private void addFilterTab(Integer specialtyId, String label) {
+        TextView tab = new TextView(this);
+        LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(
+                LinearLayout.LayoutParams.WRAP_CONTENT,
+                92
+        );
+        params.setMarginEnd(16);
+        tab.setLayoutParams(params);
+        tab.setGravity(Gravity.CENTER);
+        tab.setPadding(36, 0, 36, 0);
+        tab.setText(label);
+        tab.setTextSize(13f);
+
+        boolean isSelected = (specialtyId == null && selectedSpecialtyId == null) ||
+                (specialtyId != null && specialtyId.equals(selectedSpecialtyId));
+
+        if (isSelected) {
+            tab.setBackgroundResource(R.drawable.bg_button_primary);
+            tab.setTextColor(ContextCompat.getColor(this, R.color.white));
+            tab.setTypeface(null, android.graphics.Typeface.BOLD);
+        } else {
+            tab.setBackgroundResource(R.drawable.bg_card_white);
+            tab.setTextColor(ContextCompat.getColor(this, R.color.text_secondary));
+        }
+
+        tab.setOnClickListener(v -> {
+            selectedSpecialtyId = specialtyId;
+            renderFilterTabs();
+            refreshDoctorList();
+        });
+        layoutFilterTabs.addView(tab);
+    }
+
+    private void refreshDoctorList() {
+        List<Doctor> list = doctorRepository.getDoctors(true, selectedSpecialtyId, etSearch.getText().toString());
+        adapter.updateData(list);
+        tvEmpty.setVisibility(list.isEmpty() ? View.VISIBLE : View.GONE);
+    }
+}

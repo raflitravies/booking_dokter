@@ -46,6 +46,18 @@
         <activity
             android:name=".activities.admin.ScheduleFormActivity"
             android:exported="false" />
+        <activity
+            android:name=".activities.patient.DoctorListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.patient.BookingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.patient.BookingHistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.patient.BookingSummaryActivity"
+            android:exported="false" />
 
     </application>
 
