@@ -40,6 +40,12 @@
         <activity
             android:name=".activities.admin.ManageDoctorActivity"
             android:exported="false" />
+        <activity
+            android:name=".activities.admin.DoctorFormActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.admin.ScheduleFormActivity"
+            android:exported="false" />
 
     </application>
 
