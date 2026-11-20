@@ -31,6 +31,16 @@
             android:name=".activities.admin.AdminDashboardActivity"
             android:exported="false" />
 
+        <activity
+            android:name=".activities.admin.ManageSpecialtyActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.admin.IncomingBookingActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.admin.ManageDoctorActivity"
+            android:exported="false" />
+
     </application>
 
 </manifest>
