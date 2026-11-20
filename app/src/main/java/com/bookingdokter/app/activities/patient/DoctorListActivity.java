@@ -1,6 +1,7 @@
 package com.bookingdokter.app.activities.patient;
 
 import android.content.Intent;
+import android.graphics.Typeface;
 import android.os.Bundle;
 import android.text.Editable;
 import android.text.TextWatcher;
@@ -19,12 +20,13 @@ import com.bookingdokter.app.models.Doctor;
 import com.bookingdokter.app.models.Specialty;
 import com.bookingdokter.app.repositories.DoctorRepository;
 import com.bookingdokter.app.repositories.SpecialtyRepository;
+import com.bookingdokter.app.utils.PatientNavHelper;
 import com.bookingdokter.app.utils.SessionManager;
 import java.util.List;
 
 public class DoctorListActivity extends AppCompatActivity {
 
-    private TextView btnBack, tvEmpty;
+    private TextView tvEmpty, tvDoctorCountBadge;
     private EditText etSearch;
     private LinearLayout layoutFilterTabs;
     private RecyclerView rvDoctors;
@@ -46,6 +48,7 @@ public class DoctorListActivity extends AppCompatActivity {
         }
 
         setContentView(R.layout.activity_doctor_list);
+        PatientNavHelper.setupBottomNav(this, "DOCTORS");
 
         int incomingSpecId = getIntent().getIntExtra("specialty_id", -1);
         if (incomingSpecId > 0) {
@@ -55,8 +58,8 @@ public class DoctorListActivity extends AppCompatActivity {
         doctorRepository = new DoctorRepository(this);
         specialtyRepository = new SpecialtyRepository(this);
 
-        btnBack = findViewById(R.id.btnBackDoctorList);
         tvEmpty = findViewById(R.id.tvEmptyDoctorList);
+        tvDoctorCountBadge = findViewById(R.id.tvDoctorCountBadge);
         etSearch = findViewById(R.id.etSearchDoctorPatient);
         layoutFilterTabs = findViewById(R.id.layoutSpecialtyFilterTabs);
         rvDoctors = findViewById(R.id.rvDoctorListPatient);
@@ -87,7 +90,6 @@ public class DoctorListActivity extends AppCompatActivity {
         renderFilterTabs();
         refreshDoctorList();
 
-        btnBack.setOnClickListener(v -> finish());
         etSearch.addTextChangedListener(new TextWatcher() {
             @Override
             public void beforeTextChanged(CharSequence s, int start, int count, int after) {}
@@ -100,6 +102,22 @@ public class DoctorListActivity extends AppCompatActivity {
             @Override
             public void afterTextChanged(Editable s) {}
         });
+    }
+
+    @Override
+    protected void onNewIntent(Intent intent) {
+        super.onNewIntent(intent);
+        setIntent(intent);
+        int incomingSpecId = intent.getIntExtra("specialty_id", -1);
+        selectedSpecialtyId = incomingSpecId > 0 ? incomingSpecId : null;
+        renderFilterTabs();
+        refreshDoctorList();
+    }
+
+    @Override
+    protected void onResume() {
+        super.onResume();
+        PatientNavHelper.setupBottomNav(this, "DOCTORS");
     }
 
     private void renderFilterTabs() {
@@ -116,25 +134,25 @@ public class DoctorListActivity extends AppCompatActivity {
         TextView tab = new TextView(this);
         LinearLayout.LayoutParams params = new LinearLayout.LayoutParams(
                 LinearLayout.LayoutParams.WRAP_CONTENT,
-                92
+                88
         );
         params.setMarginEnd(16);
         tab.setLayoutParams(params);
         tab.setGravity(Gravity.CENTER);
-        tab.setPadding(36, 0, 36, 0);
+        tab.setPadding(38, 0, 38, 0);
         tab.setText(label);
-        tab.setTextSize(13f);
+        tab.setTextSize(12f);
 
         boolean isSelected = (specialtyId == null && selectedSpecialtyId == null) ||
                 (specialtyId != null && specialtyId.equals(selectedSpecialtyId));
 
         if (isSelected) {
-            tab.setBackgroundResource(R.drawable.bg_button_primary);
+            tab.setBackgroundResource(R.drawable.bg_pill_navy);
             tab.setTextColor(ContextCompat.getColor(this, R.color.white));
-            tab.setTypeface(null, android.graphics.Typeface.BOLD);
+            tab.setTypeface(null, Typeface.BOLD);
         } else {
-            tab.setBackgroundResource(R.drawable.bg_card_white);
-            tab.setTextColor(ContextCompat.getColor(this, R.color.text_secondary));
+            tab.setBackgroundResource(R.drawable.bg_pill_blue_light);
+            tab.setTextColor(ContextCompat.getColor(this, R.color.primary_blue));
         }
 
         tab.setOnClickListener(v -> {
@@ -148,6 +166,7 @@ public class DoctorListActivity extends AppCompatActivity {
     private void refreshDoctorList() {
         List<Doctor> list = doctorRepository.getDoctors(true, selectedSpecialtyId, etSearch.getText().toString());
         adapter.updateData(list);
+        tvDoctorCountBadge.setText(String.valueOf(list.size()));
         tvEmpty.setVisibility(list.isEmpty() ? View.VISIBLE : View.GONE);
     }
 }

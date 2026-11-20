@@ -225,4 +225,23 @@ public class ScheduleRepository {
         s.setIsActive(cursor.getInt(cursor.getColumnIndexOrThrow("is_active")));
         return s;
     }
+    public List<DoctorSchedule> getSchedulesByDate(String practiceDate) {
+        List<DoctorSchedule> list = new ArrayList<>();
+        SQLiteDatabase db = dbHelper.getReadableDatabase();
+        Cursor cursor = db.query(
+                "doctor_schedules",
+                null,
+                "practice_date = ? AND is_active = 1",
+                new String[]{practiceDate},
+                null, null,
+                "doctor_id ASC, start_time ASC"
+        );
+        if (cursor != null) {
+            while (cursor.moveToNext()) {
+                list.add(mapCursorToSchedule(cursor));
+            }
+            cursor.close();
+        }
+        return list;
+    }
 }
