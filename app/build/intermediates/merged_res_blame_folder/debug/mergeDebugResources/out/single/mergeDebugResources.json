@@ -1,0 +1,222 @@
+[
+    {
+        "merged": "com.example.medicare.app-debug-35:/mipmap-hdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.medicare.app-main-37:/mipmap-hdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_bg_badge.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/bg_badge.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable-nodpi_pat_female.png.flat",
+        "source": "com.example.medicare.app-main-37:/drawable-nodpi/pat_female.png"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_back.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_back.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_wallet.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_wallet.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/mipmap-anydpi-v26_ic_launcher_round.xml.flat",
+        "source": "com.example.medicare.app-main-37:/mipmap-anydpi-v26/ic_launcher_round.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_phone.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_phone.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/mipmap-hdpi_ic_launcher.webp.flat",
+        "source": "com.example.medicare.app-main-37:/mipmap-hdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/xml_data_extraction_rules.xml.flat",
+        "source": "com.example.medicare.app-main-37:/xml/data_extraction_rules.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/mipmap-xxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.medicare.app-main-37:/mipmap-xxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_stethoscope.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_stethoscope.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_edit.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_edit.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_brain.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_brain.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_home.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_home.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_pin.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_pin.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable-nodpi_doc_female.png.flat",
+        "source": "com.example.medicare.app-main-37:/drawable-nodpi/doc_female.png"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/mipmap-xxxhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.medicare.app-main-37:/mipmap-xxxhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_check.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_check.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/xml_backup_rules.xml.flat",
+        "source": "com.example.medicare.app-main-37:/xml/backup_rules.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_eye.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_eye.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/mipmap-anydpi-v26_ic_launcher.xml.flat",
+        "source": "com.example.medicare.app-main-37:/mipmap-anydpi-v26/ic_launcher.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/mipmap-xxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.medicare.app-main-37:/mipmap-xxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_list.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_list.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_launcher_foreground.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_launcher_foreground.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_delete.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_delete.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_mood.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_mood.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_bell.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_bell.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/layout_activity_page.xml.flat",
+        "source": "com.example.medicare.app-main-37:/layout/activity_page.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_person_add.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_person_add.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_person.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_person.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_mail.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_mail.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_heart.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_heart.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable-nodpi_pat_male.png.flat",
+        "source": "com.example.medicare.app-main-37:/drawable-nodpi/pat_male.png"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_logout.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_logout.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_inbox.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_inbox.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_close.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_close.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable-nodpi_doc_male.png.flat",
+        "source": "com.example.medicare.app-main-37:/drawable-nodpi/doc_male.png"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_block.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_block.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_star.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_star.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_event.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_event.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/mipmap-mdpi_ic_launcher.webp.flat",
+        "source": "com.example.medicare.app-main-37:/mipmap-mdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable-nodpi_logo_medicare.png.flat",
+        "source": "com.example.medicare.app-main-37:/drawable-nodpi/logo_medicare.png"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_search.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_search.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_bg_circle.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/bg_circle.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_glossy_gradient_medical_cross_logo.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/glossy_gradient_medical_cross_logo.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_lock.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_lock.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_clock.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_clock.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_tooth.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_tooth.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_medical.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_medical.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_launcher_background.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_launcher_background.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/mipmap-xhdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.medicare.app-main-37:/mipmap-xhdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_grid.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_grid.xml"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/mipmap-mdpi_ic_launcher_round.webp.flat",
+        "source": "com.example.medicare.app-main-37:/mipmap-mdpi/ic_launcher_round.webp"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/mipmap-xxxhdpi_ic_launcher.webp.flat",
+        "source": "com.example.medicare.app-main-37:/mipmap-xxxhdpi/ic_launcher.webp"
+    },
+    {
+        "merged": "com.example.medicare.app-debug-35:/mipmap-xhdpi_ic_launcher.webp.flat",
+        "source": "com.example.medicare.app-main-37:/mipmap-xhdpi/ic_launcher.webp"
+    }
+]

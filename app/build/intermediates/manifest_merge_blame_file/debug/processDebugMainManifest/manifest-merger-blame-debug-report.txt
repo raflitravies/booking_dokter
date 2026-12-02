@@ -1,0 +1,224 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.medicare"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-permission android:name="android.permission.POST_NOTIFICATIONS" />
+11-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:5:5-77
+11-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:5:22-74
+12
+13    <permission
+13-->[androidx.core:core:1.13.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\cf22b6115fd4a90c738786856e7c791b\workspace\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+14        android:name="com.example.medicare.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+14-->[androidx.core:core:1.13.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\cf22b6115fd4a90c738786856e7c791b\workspace\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+15        android:protectionLevel="signature" />
+15-->[androidx.core:core:1.13.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\cf22b6115fd4a90c738786856e7c791b\workspace\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+16
+17    <uses-permission android:name="com.example.medicare.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+17-->[androidx.core:core:1.13.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\cf22b6115fd4a90c738786856e7c791b\workspace\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.13.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\cf22b6115fd4a90c738786856e7c791b\workspace\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+18
+19    <application
+19-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:7:5-40:19
+20        android:allowBackup="true"
+20-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:8:9-35
+21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+21-->[androidx.core:core:1.13.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\cf22b6115fd4a90c738786856e7c791b\workspace\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+22        android:dataExtractionRules="@xml/data_extraction_rules"
+22-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:9:9-65
+23        android:debuggable="true"
+24        android:extractNativeLibs="false"
+25        android:fullBackupContent="@xml/backup_rules"
+25-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:10:9-54
+26        android:icon="@mipmap/ic_launcher"
+26-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:11:9-43
+27        android:label="@string/app_name"
+27-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:12:9-41
+28        android:roundIcon="@mipmap/ic_launcher_round"
+28-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:13:9-54
+29        android:supportsRtl="true"
+29-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:14:9-35
+30        android:testOnly="true"
+31        android:theme="@style/Theme.MediCare" >
+31-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:15:9-46
+32        <activity
+32-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:16:9-25:20
+33            android:name="com.example.medicare.LoginActivity"
+33-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:17:13-42
+34            android:exported="true"
+34-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:18:13-36
+35            android:windowSoftInputMode="adjustResize" >
+35-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:19:13-55
+36            <intent-filter>
+36-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:20:13-24:29
+37                <action android:name="android.intent.action.MAIN" />
+37-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:21:17-69
+37-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:21:25-66
+38
+39                <category android:name="android.intent.category.LAUNCHER" />
+39-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:23:17-77
+39-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:23:27-74
+40            </intent-filter>
+41        </activity>
+42        <activity
+42-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:26:9-79
+43            android:name="com.example.medicare.RegisterActivity"
+43-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:26:19-51
+44            android:exported="false" />
+44-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:26:52-76
+45        <activity
+45-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:27:9-75
+46            android:name="com.example.medicare.HomeActivity"
+46-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:27:19-47
+47            android:exported="false" />
+47-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:27:48-72
+48        <activity
+48-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:28:9-80
+49            android:name="com.example.medicare.AdminDashActivity"
+49-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:28:19-52
+50            android:exported="false" />
+50-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:28:53-77
+51        <activity
+51-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:29:9-81
+52            android:name="com.example.medicare.DoctorListActivity"
+52-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:29:19-53
+53            android:exported="false" />
+53-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:29:54-78
+54        <activity
+54-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:30:9-82
+55            android:name="com.example.medicare.BookingFormActivity"
+55-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:30:19-54
+56            android:exported="false" />
+56-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:30:55-79
+57        <activity
+57-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:31:9-78
+58            android:name="com.example.medicare.HistoryActivity"
+58-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:31:19-50
+59            android:exported="false" />
+59-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:31:51-75
+60        <activity
+60-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:32:9-76
+61            android:name="com.example.medicare.InboxActivity"
+61-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:32:19-48
+62            android:exported="false" />
+62-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:32:49-73
+63        <activity
+63-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:33:9-114
+64            android:name="com.example.medicare.NotifActivity"
+64-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:33:19-48
+65            android:exported="false"
+65-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:33:49-73
+66            android:theme="@style/Theme.MediCare" />
+66-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:33:74-111
+67        <activity
+67-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:34:9-78
+68            android:name="com.example.medicare.SummaryActivity"
+68-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:34:19-50
+69            android:exported="false" />
+69-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:34:51-75
+70        <activity
+70-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:35:9-81
+71            android:name="com.example.medicare.DoctorFormActivity"
+71-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:35:19-53
+72            android:exported="false" />
+72-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:35:54-78
+73        <activity
+73-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:36:9-78
+74            android:name="com.example.medicare.PaymentActivity"
+74-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:36:19-50
+75            android:exported="false" />
+75-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:36:51-75
+76        <activity
+76-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:37:9-78
+77            android:name="com.example.medicare.SuccessActivity"
+77-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:37:19-50
+78            android:exported="false" />
+78-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:37:51-75
+79
+80        <receiver
+80-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:38:9-74
+81            android:name="com.example.medicare.PayReceiver"
+81-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:38:19-46
+82            android:exported="false" />
+82-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:38:47-71
+83
+84        <activity
+84-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:39:9-78
+85            android:name="com.example.medicare.ProfileActivity"
+85-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:39:19-50
+86            android:exported="false" />
+86-->C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\AndroidManifest.xml:39:51-75
+87
+88        <provider
+88-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\f26e67b286408a4330847ae4b2efa36b\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+89            android:name="androidx.startup.InitializationProvider"
+89-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\f26e67b286408a4330847ae4b2efa36b\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+90            android:authorities="com.example.medicare.androidx-startup"
+90-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\f26e67b286408a4330847ae4b2efa36b\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+91            android:exported="false" >
+91-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\f26e67b286408a4330847ae4b2efa36b\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+92            <meta-data
+92-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\f26e67b286408a4330847ae4b2efa36b\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+93                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+93-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\f26e67b286408a4330847ae4b2efa36b\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+94                android:value="androidx.startup" />
+94-->[androidx.emoji2:emoji2:1.3.0] C:\Users\hi\.gradle\caches\9.3.0\transforms\f26e67b286408a4330847ae4b2efa36b\workspace\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+95            <meta-data
+95-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\hi\.gradle\caches\9.3.0\transforms\8a2dfed59f2d4a04cf69569356be19e0\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+96                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+96-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\hi\.gradle\caches\9.3.0\transforms\8a2dfed59f2d4a04cf69569356be19e0\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+97                android:value="androidx.startup" />
+97-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\hi\.gradle\caches\9.3.0\transforms\8a2dfed59f2d4a04cf69569356be19e0\workspace\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+98            <meta-data
+98-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+99                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+99-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+100                android:value="androidx.startup" />
+100-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+101        </provider>
+102
+103        <receiver
+103-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+104            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+105            android:directBootAware="false"
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+106            android:enabled="true"
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+107            android:exported="true"
+107-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+108            android:permission="android.permission.DUMP" >
+108-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+109            <intent-filter>
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+110                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+111            </intent-filter>
+112            <intent-filter>
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+113                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+114            </intent-filter>
+115            <intent-filter>
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+116                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+117            </intent-filter>
+118            <intent-filter>
+118-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+119                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+120            </intent-filter>
+121        </receiver>
+122    </application>
+123
+124</manifest>
