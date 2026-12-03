@@ -13,30 +13,67 @@
         android:roundIcon="@mipmap/ic_launcher_round"
         android:supportsRtl="true"
         android:theme="@style/Theme.MediCare">
+
+        <!-- Auth Activities -->
         <activity
-            android:name=".LoginActivity"
+            android:name=".activities.auth.LoginActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize">
             <intent-filter>
                 <action android:name="android.intent.action.MAIN" />
-
                 <category android:name="android.intent.category.LAUNCHER" />
             </intent-filter>
         </activity>
-        <activity android:name=".RegisterActivity" android:exported="false" />
-        <activity android:name=".HomeActivity" android:exported="false" />
-        <activity android:name=".AdminDashActivity" android:exported="false" />
-        <activity android:name=".DoctorListActivity" android:exported="false" />
-        <activity android:name=".BookingFormActivity" android:exported="false" />
-        <activity android:name=".HistoryActivity" android:exported="false" />
-        <activity android:name=".InboxActivity" android:exported="false" />
-        <activity android:name=".NotifActivity" android:exported="false" android:theme="@style/Theme.MediCare" />
-        <activity android:name=".SummaryActivity" android:exported="false" />
-        <activity android:name=".DoctorFormActivity" android:exported="false" />
-        <activity android:name=".PaymentActivity" android:exported="false" />
-        <activity android:name=".SuccessActivity" android:exported="false" />
-        <receiver android:name=".PayReceiver" android:exported="false" />
-        <activity android:name=".ProfileActivity" android:exported="false" />
+        <activity
+            android:name=".activities.auth.RegisterActivity"
+            android:exported="false" />
+
+        <!-- Admin Activities -->
+        <activity
+            android:name=".activities.admin.AdminDashActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.admin.InboxActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.admin.DoctorFormActivity"
+            android:exported="false" />
+
+        <!-- Patient Activities -->
+        <activity
+            android:name=".activities.patient.HomeActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.patient.DoctorListActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.patient.BookingFormActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.patient.SummaryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.patient.PaymentActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.patient.SuccessActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.patient.HistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name=".activities.patient.NotifActivity"
+            android:exported="false"
+            android:theme="@style/Theme.MediCare" />
+        <activity
+            android:name=".activities.patient.ProfileActivity"
+            android:exported="false" />
+
+        <!-- Broadcast Receiver -->
+        <receiver
+            android:name=".utils.PayReceiver"
+            android:exported="false" />
+
     </application>
 
 </manifest>

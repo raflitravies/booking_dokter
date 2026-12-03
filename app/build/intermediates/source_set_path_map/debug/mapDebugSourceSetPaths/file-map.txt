@@ -1,38 +1,38 @@
-com.example.medicare.app-jetified-lifecycle-viewmodel-savedstate-2.6.2-0 C:\Users\hi\.gradle\caches\9.3.0\transforms\021173bc7212300c696240913a999b85\workspace\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\res
-com.example.medicare.app-core-runtime-2.2.0-1 C:\Users\hi\.gradle\caches\9.3.0\transforms\16ca4fbbbb1b05182def0f93e7d8484a\workspace\transformed\core-runtime-2.2.0\res
-com.example.medicare.app-jetified-lifecycle-runtime-ktx-2.6.2-2 C:\Users\hi\.gradle\caches\9.3.0\transforms\1c3264acbec554ccf32047768ee9af72\workspace\transformed\jetified-lifecycle-runtime-ktx-2.6.2\res
-com.example.medicare.app-coordinatorlayout-1.1.0-3 C:\Users\hi\.gradle\caches\9.3.0\transforms\238293c4c9eb3451bf44abc77396a0e3\workspace\transformed\coordinatorlayout-1.1.0\res
-com.example.medicare.app-transition-1.5.0-4 C:\Users\hi\.gradle\caches\9.3.0\transforms\3289c491f2de4595af9f80d22730b4cc\workspace\transformed\transition-1.5.0\res
-com.example.medicare.app-fragment-1.5.4-5 C:\Users\hi\.gradle\caches\9.3.0\transforms\33a03d6b74a0aaa950f740706b6e94e4\workspace\transformed\fragment-1.5.4\res
-com.example.medicare.app-jetified-savedstate-1.2.1-6 C:\Users\hi\.gradle\caches\9.3.0\transforms\3688fc099adbd0bc97c120264f67e0d1\workspace\transformed\jetified-savedstate-1.2.1\res
-com.example.medicare.app-jetified-core-ktx-1.13.0-7 C:\Users\hi\.gradle\caches\9.3.0\transforms\3e590fbfd4b9917dd118c794c2a8335d\workspace\transformed\jetified-core-ktx-1.13.0\res
-com.example.medicare.app-constraintlayout-2.1.4-8 C:\Users\hi\.gradle\caches\9.3.0\transforms\40553d8f0661c5fd7bc44c87d19bc02c\workspace\transformed\constraintlayout-2.1.4\res
-com.example.medicare.app-recyclerview-1.1.0-9 C:\Users\hi\.gradle\caches\9.3.0\transforms\42779294c275a6b370dde18c73d10883\workspace\transformed\recyclerview-1.1.0\res
-com.example.medicare.app-drawerlayout-1.1.1-10 C:\Users\hi\.gradle\caches\9.3.0\transforms\44cb6587a102cfb30c21dfc57dece3db\workspace\transformed\drawerlayout-1.1.1\res
-com.example.medicare.app-lifecycle-livedata-core-2.6.2-11 C:\Users\hi\.gradle\caches\9.3.0\transforms\44fd546ae4be5b096ea7e59919cc8957\workspace\transformed\lifecycle-livedata-core-2.6.2\res
-com.example.medicare.app-lifecycle-livedata-2.6.2-12 C:\Users\hi\.gradle\caches\9.3.0\transforms\4d1c65a71deb5880638a55fe0c0ff094\workspace\transformed\lifecycle-livedata-2.6.2\res
-com.example.medicare.app-lifecycle-viewmodel-2.6.2-13 C:\Users\hi\.gradle\caches\9.3.0\transforms\562878ab8d70c15515cae4cd40678478\workspace\transformed\lifecycle-viewmodel-2.6.2\res
-com.example.medicare.app-jetified-emoji2-views-helper-1.3.0-14 C:\Users\hi\.gradle\caches\9.3.0\transforms\592955d724f5c60275e958832567a5cc\workspace\transformed\jetified-emoji2-views-helper-1.3.0\res
-com.example.medicare.app-appcompat-1.7.0-15 C:\Users\hi\.gradle\caches\9.3.0\transforms\5b7624124bad1758412358c6c1663941\workspace\transformed\appcompat-1.7.0\res
-com.example.medicare.app-jetified-activity-1.9.0-16 C:\Users\hi\.gradle\caches\9.3.0\transforms\68d1a2bac54bc42cd1aa0cace0a68059\workspace\transformed\jetified-activity-1.9.0\res
-com.example.medicare.app-jetified-profileinstaller-1.3.1-17 C:\Users\hi\.gradle\caches\9.3.0\transforms\6ee10894a3ac2976d7c9d0bf291a45cb\workspace\transformed\jetified-profileinstaller-1.3.1\res
-com.example.medicare.app-jetified-annotation-experimental-1.4.0-18 C:\Users\hi\.gradle\caches\9.3.0\transforms\6fa365ef1cd2dcd4f43ef9e8692cf687\workspace\transformed\jetified-annotation-experimental-1.4.0\res
-com.example.medicare.app-jetified-viewpager2-1.0.0-19 C:\Users\hi\.gradle\caches\9.3.0\transforms\7547ae4ce121eeb4aae87a0bbdfdb608\workspace\transformed\jetified-viewpager2-1.0.0\res
-com.example.medicare.app-jetified-activity-ktx-1.9.0-20 C:\Users\hi\.gradle\caches\9.3.0\transforms\7c13bb49da3b1e8bcd0585ae58de0f87\workspace\transformed\jetified-activity-ktx-1.9.0\res
-com.example.medicare.app-jetified-lifecycle-process-2.6.2-21 C:\Users\hi\.gradle\caches\9.3.0\transforms\8a2dfed59f2d4a04cf69569356be19e0\workspace\transformed\jetified-lifecycle-process-2.6.2\res
-com.example.medicare.app-jetified-startup-runtime-1.1.1-22 C:\Users\hi\.gradle\caches\9.3.0\transforms\8bd1e86acdc259b294c5427d36745d9b\workspace\transformed\jetified-startup-runtime-1.1.1\res
-com.example.medicare.app-cardview-1.0.0-23 C:\Users\hi\.gradle\caches\9.3.0\transforms\ae5d90c81af01379a5273be38f5228b5\workspace\transformed\cardview-1.0.0\res
-com.example.medicare.app-jetified-appcompat-resources-1.7.0-24 C:\Users\hi\.gradle\caches\9.3.0\transforms\b5c20196e2fe936294db64b507343822\workspace\transformed\jetified-appcompat-resources-1.7.0\res
-com.example.medicare.app-material-1.12.0-25 C:\Users\hi\.gradle\caches\9.3.0\transforms\c81b375b46c4673e025ecadfa230acee\workspace\transformed\material-1.12.0\res
-com.example.medicare.app-core-1.13.0-26 C:\Users\hi\.gradle\caches\9.3.0\transforms\cf22b6115fd4a90c738786856e7c791b\workspace\transformed\core-1.13.0\res
-com.example.medicare.app-lifecycle-runtime-2.6.2-27 C:\Users\hi\.gradle\caches\9.3.0\transforms\d26d695b021fd2cfed77503d28d097d4\workspace\transformed\lifecycle-runtime-2.6.2\res
-com.example.medicare.app-jetified-savedstate-ktx-1.2.1-28 C:\Users\hi\.gradle\caches\9.3.0\transforms\ee31c5683a4f876f802eff093c377905\workspace\transformed\jetified-savedstate-ktx-1.2.1\res
-com.example.medicare.app-jetified-emoji2-1.3.0-29 C:\Users\hi\.gradle\caches\9.3.0\transforms\f26e67b286408a4330847ae4b2efa36b\workspace\transformed\jetified-emoji2-1.3.0\res
-com.example.medicare.app-jetified-lifecycle-viewmodel-ktx-2.6.2-30 C:\Users\hi\.gradle\caches\9.3.0\transforms\fd8f7f820640a0816c1efa1cf9101c65\workspace\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\res
-com.example.medicare.app-pngs-31 C:\Users\hi\AndroidStudioProjects\MediCare\app\build\generated\res\pngs\debug
-com.example.medicare.app-resValues-32 C:\Users\hi\AndroidStudioProjects\MediCare\app\build\generated\res\resValues\debug
-com.example.medicare.app-packageDebugResources-33 C:\Users\hi\AndroidStudioProjects\MediCare\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
-com.example.medicare.app-packageDebugResources-34 C:\Users\hi\AndroidStudioProjects\MediCare\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
-com.example.medicare.app-debug-35 C:\Users\hi\AndroidStudioProjects\MediCare\app\build\intermediates\merged_res\debug\mergeDebugResources
-com.example.medicare.app-debug-36 C:\Users\hi\AndroidStudioProjects\MediCare\app\src\debug\res
-com.example.medicare.app-main-37 C:\Users\hi\AndroidStudioProjects\MediCare\app\src\main\res
+com.example.medicare.app-jetified-annotation-experimental-1.4.0-0 C:\Users\Rafli Travies\.gradle\caches\transforms-4\0771cc26d20656251367df8af9a5f597\transformed\jetified-annotation-experimental-1.4.0\res
+com.example.medicare.app-jetified-core-ktx-1.13.0-1 C:\Users\Rafli Travies\.gradle\caches\transforms-4\12504685d3314b538c802dc0d35ceaff\transformed\jetified-core-ktx-1.13.0\res
+com.example.medicare.app-jetified-profileinstaller-1.3.1-2 C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\res
+com.example.medicare.app-jetified-lifecycle-viewmodel-ktx-2.6.2-3 C:\Users\Rafli Travies\.gradle\caches\transforms-4\1cb897d8e561be09163cd942925c6530\transformed\jetified-lifecycle-viewmodel-ktx-2.6.2\res
+com.example.medicare.app-coordinatorlayout-1.1.0-4 C:\Users\Rafli Travies\.gradle\caches\transforms-4\1e19c919a584d413b4422b9982501894\transformed\coordinatorlayout-1.1.0\res
+com.example.medicare.app-cardview-1.0.0-5 C:\Users\Rafli Travies\.gradle\caches\transforms-4\2217403bdccaf24deb12319ec085a9bc\transformed\cardview-1.0.0\res
+com.example.medicare.app-jetified-lifecycle-viewmodel-savedstate-2.6.2-6 C:\Users\Rafli Travies\.gradle\caches\transforms-4\39aca15a7c1dca9c394db78aebf0bbba\transformed\jetified-lifecycle-viewmodel-savedstate-2.6.2\res
+com.example.medicare.app-jetified-lifecycle-runtime-ktx-2.6.2-7 C:\Users\Rafli Travies\.gradle\caches\transforms-4\41ddf7e4dcf02bd53118f04d02a66fef\transformed\jetified-lifecycle-runtime-ktx-2.6.2\res
+com.example.medicare.app-core-1.13.0-8 C:\Users\Rafli Travies\.gradle\caches\transforms-4\4d1bbb400bdc8ef49d51cdca4bfeb2f9\transformed\core-1.13.0\res
+com.example.medicare.app-fragment-1.5.4-9 C:\Users\Rafli Travies\.gradle\caches\transforms-4\4db80f00ff2544d35e6f66e652356a94\transformed\fragment-1.5.4\res
+com.example.medicare.app-jetified-emoji2-1.3.0-10 C:\Users\Rafli Travies\.gradle\caches\transforms-4\6f45d69b5600f23426b1c8074fd60fa6\transformed\jetified-emoji2-1.3.0\res
+com.example.medicare.app-jetified-appcompat-resources-1.7.0-11 C:\Users\Rafli Travies\.gradle\caches\transforms-4\6f97085f62a3b0878f325b27f659fac8\transformed\jetified-appcompat-resources-1.7.0\res
+com.example.medicare.app-lifecycle-livedata-2.6.2-12 C:\Users\Rafli Travies\.gradle\caches\transforms-4\7217c18810cceda0c8ee249b95ff3be8\transformed\lifecycle-livedata-2.6.2\res
+com.example.medicare.app-jetified-emoji2-views-helper-1.3.0-13 C:\Users\Rafli Travies\.gradle\caches\transforms-4\72d7adf5115be2032899d371d44980bf\transformed\jetified-emoji2-views-helper-1.3.0\res
+com.example.medicare.app-jetified-savedstate-1.2.1-14 C:\Users\Rafli Travies\.gradle\caches\transforms-4\7823ac44937366bad424c38f800faa5b\transformed\jetified-savedstate-1.2.1\res
+com.example.medicare.app-material-1.12.0-15 C:\Users\Rafli Travies\.gradle\caches\transforms-4\847aac380fc3c08fd2725ccd564d3303\transformed\material-1.12.0\res
+com.example.medicare.app-constraintlayout-2.1.4-16 C:\Users\Rafli Travies\.gradle\caches\transforms-4\8a5bee7b2fe9e5b6405073d4cfeefd5b\transformed\constraintlayout-2.1.4\res
+com.example.medicare.app-core-runtime-2.2.0-17 C:\Users\Rafli Travies\.gradle\caches\transforms-4\97388d2907831fc3a899630fbd83b0a1\transformed\core-runtime-2.2.0\res
+com.example.medicare.app-jetified-activity-ktx-1.9.0-18 C:\Users\Rafli Travies\.gradle\caches\transforms-4\99310ba94c43bfdac923bfda21be3b37\transformed\jetified-activity-ktx-1.9.0\res
+com.example.medicare.app-appcompat-1.7.0-19 C:\Users\Rafli Travies\.gradle\caches\transforms-4\99965f261763b6b507da9a4a0bc7c7ec\transformed\appcompat-1.7.0\res
+com.example.medicare.app-jetified-savedstate-ktx-1.2.1-20 C:\Users\Rafli Travies\.gradle\caches\transforms-4\9c6289c8e6705ae6cb649afaced84a22\transformed\jetified-savedstate-ktx-1.2.1\res
+com.example.medicare.app-jetified-startup-runtime-1.1.1-21 C:\Users\Rafli Travies\.gradle\caches\transforms-4\a66888173bd6187480fca5b8883643e1\transformed\jetified-startup-runtime-1.1.1\res
+com.example.medicare.app-drawerlayout-1.1.1-22 C:\Users\Rafli Travies\.gradle\caches\transforms-4\b358c47262424c8c1142b324dc214865\transformed\drawerlayout-1.1.1\res
+com.example.medicare.app-lifecycle-runtime-2.6.2-23 C:\Users\Rafli Travies\.gradle\caches\transforms-4\c12f0ece78920ac17571c02f676a0b7b\transformed\lifecycle-runtime-2.6.2\res
+com.example.medicare.app-lifecycle-livedata-core-2.6.2-24 C:\Users\Rafli Travies\.gradle\caches\transforms-4\c2c6e25bd996e2b732498adbc8282980\transformed\lifecycle-livedata-core-2.6.2\res
+com.example.medicare.app-jetified-activity-1.9.0-25 C:\Users\Rafli Travies\.gradle\caches\transforms-4\cd1b7b591442db77e5b110d9137aa95f\transformed\jetified-activity-1.9.0\res
+com.example.medicare.app-lifecycle-viewmodel-2.6.2-26 C:\Users\Rafli Travies\.gradle\caches\transforms-4\d4eeb99c997bc9eebbd84fc866a61f37\transformed\lifecycle-viewmodel-2.6.2\res
+com.example.medicare.app-transition-1.5.0-27 C:\Users\Rafli Travies\.gradle\caches\transforms-4\d5cde20f8198774dc62693645d092405\transformed\transition-1.5.0\res
+com.example.medicare.app-jetified-lifecycle-process-2.6.2-28 C:\Users\Rafli Travies\.gradle\caches\transforms-4\e1da0e94700fcca2242d6c4173f6914e\transformed\jetified-lifecycle-process-2.6.2\res
+com.example.medicare.app-recyclerview-1.1.0-29 C:\Users\Rafli Travies\.gradle\caches\transforms-4\e86a2e79e383e6744573cc31fbf328f7\transformed\recyclerview-1.1.0\res
+com.example.medicare.app-jetified-viewpager2-1.0.0-30 C:\Users\Rafli Travies\.gradle\caches\transforms-4\f45765f218c470d822d7bb3332ea4f9a\transformed\jetified-viewpager2-1.0.0\res
+com.example.medicare.app-pngs-31 C:\Users\Rafli Travies\AndroidStudioProjects\BookingDokter\app\build\generated\res\pngs\debug
+com.example.medicare.app-resValues-32 C:\Users\Rafli Travies\AndroidStudioProjects\BookingDokter\app\build\generated\res\resValues\debug
+com.example.medicare.app-packageDebugResources-33 C:\Users\Rafli Travies\AndroidStudioProjects\BookingDokter\app\build\intermediates\incremental\debug\packageDebugResources\merged.dir
+com.example.medicare.app-packageDebugResources-34 C:\Users\Rafli Travies\AndroidStudioProjects\BookingDokter\app\build\intermediates\incremental\debug\packageDebugResources\stripped.dir
+com.example.medicare.app-debug-35 C:\Users\Rafli Travies\AndroidStudioProjects\BookingDokter\app\build\intermediates\merged_res\debug\mergeDebugResources
+com.example.medicare.app-debug-36 C:\Users\Rafli Travies\AndroidStudioProjects\BookingDokter\app\src\debug\res
+com.example.medicare.app-main-37 C:\Users\Rafli Travies\AndroidStudioProjects\BookingDokter\app\src\main\res

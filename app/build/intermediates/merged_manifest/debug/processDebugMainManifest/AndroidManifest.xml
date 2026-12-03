@@ -29,8 +29,10 @@
         android:supportsRtl="true"
         android:testOnly="true"
         android:theme="@style/Theme.MediCare" >
+
+        <!-- Auth Activities -->
         <activity
-            android:name="com.example.medicare.LoginActivity"
+            android:name="com.example.medicare.activities.auth.LoginActivity"
             android:exported="true"
             android:windowSoftInputMode="adjustResize" >
             <intent-filter>
@@ -40,49 +42,53 @@
             </intent-filter>
         </activity>
         <activity
-            android:name="com.example.medicare.RegisterActivity"
+            android:name="com.example.medicare.activities.auth.RegisterActivity"
+            android:exported="false" />
+
+        <!-- Admin Activities -->
+        <activity
+            android:name="com.example.medicare.activities.admin.AdminDashActivity"
             android:exported="false" />
         <activity
-            android:name="com.example.medicare.HomeActivity"
+            android:name="com.example.medicare.activities.admin.InboxActivity"
             android:exported="false" />
         <activity
-            android:name="com.example.medicare.AdminDashActivity"
+            android:name="com.example.medicare.activities.admin.DoctorFormActivity"
+            android:exported="false" />
+
+        <!-- Patient Activities -->
+        <activity
+            android:name="com.example.medicare.activities.patient.HomeActivity"
             android:exported="false" />
         <activity
-            android:name="com.example.medicare.DoctorListActivity"
+            android:name="com.example.medicare.activities.patient.DoctorListActivity"
             android:exported="false" />
         <activity
-            android:name="com.example.medicare.BookingFormActivity"
+            android:name="com.example.medicare.activities.patient.BookingFormActivity"
             android:exported="false" />
         <activity
-            android:name="com.example.medicare.HistoryActivity"
+            android:name="com.example.medicare.activities.patient.SummaryActivity"
             android:exported="false" />
         <activity
-            android:name="com.example.medicare.InboxActivity"
+            android:name="com.example.medicare.activities.patient.PaymentActivity"
             android:exported="false" />
         <activity
-            android:name="com.example.medicare.NotifActivity"
+            android:name="com.example.medicare.activities.patient.SuccessActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.medicare.activities.patient.HistoryActivity"
+            android:exported="false" />
+        <activity
+            android:name="com.example.medicare.activities.patient.NotifActivity"
             android:exported="false"
             android:theme="@style/Theme.MediCare" />
         <activity
-            android:name="com.example.medicare.SummaryActivity"
-            android:exported="false" />
-        <activity
-            android:name="com.example.medicare.DoctorFormActivity"
-            android:exported="false" />
-        <activity
-            android:name="com.example.medicare.PaymentActivity"
-            android:exported="false" />
-        <activity
-            android:name="com.example.medicare.SuccessActivity"
+            android:name="com.example.medicare.activities.patient.ProfileActivity"
             android:exported="false" />
 
+        <!-- Broadcast Receiver -->
         <receiver
-            android:name="com.example.medicare.PayReceiver"
-            android:exported="false" />
-
-        <activity
-            android:name="com.example.medicare.ProfileActivity"
+            android:name="com.example.medicare.utils.PayReceiver"
             android:exported="false" />
 
         <provider
