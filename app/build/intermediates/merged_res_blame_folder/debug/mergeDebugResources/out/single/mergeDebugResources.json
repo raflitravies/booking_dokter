@@ -156,6 +156,10 @@
         "source": "com.example.medicare.app-main-37:/drawable/ic_star.xml"
     },
     {
+        "merged": "com.example.medicare.app-debug-35:/drawable_ic_child.xml.flat",
+        "source": "com.example.medicare.app-main-37:/drawable/ic_child.xml"
+    },
+    {
         "merged": "com.example.medicare.app-debug-35:/drawable_ic_event.xml.flat",
         "source": "com.example.medicare.app-main-37:/drawable/ic_event.xml"
     },

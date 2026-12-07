@@ -13,22 +13,22 @@
 11-->C:\Users\Rafli Travies\AndroidStudioProjects\BookingDokter\app\src\main\AndroidManifest.xml:5:22-74
 12
 13    <permission
-13-->[androidx.core:core:1.13.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\4d1bbb400bdc8ef49d51cdca4bfeb2f9\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
+13-->[androidx.core:core:1.13.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\da4647018f6aec5627df94bbb3f837a3\transformed\core-1.13.0\AndroidManifest.xml:22:5-24:47
 14        android:name="com.example.medicare.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
-14-->[androidx.core:core:1.13.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\4d1bbb400bdc8ef49d51cdca4bfeb2f9\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
+14-->[androidx.core:core:1.13.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\da4647018f6aec5627df94bbb3f837a3\transformed\core-1.13.0\AndroidManifest.xml:23:9-81
 15        android:protectionLevel="signature" />
-15-->[androidx.core:core:1.13.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\4d1bbb400bdc8ef49d51cdca4bfeb2f9\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
+15-->[androidx.core:core:1.13.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\da4647018f6aec5627df94bbb3f837a3\transformed\core-1.13.0\AndroidManifest.xml:24:9-44
 16
 17    <uses-permission android:name="com.example.medicare.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
-17-->[androidx.core:core:1.13.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\4d1bbb400bdc8ef49d51cdca4bfeb2f9\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
-17-->[androidx.core:core:1.13.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\4d1bbb400bdc8ef49d51cdca4bfeb2f9\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
+17-->[androidx.core:core:1.13.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\da4647018f6aec5627df94bbb3f837a3\transformed\core-1.13.0\AndroidManifest.xml:26:5-97
+17-->[androidx.core:core:1.13.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\da4647018f6aec5627df94bbb3f837a3\transformed\core-1.13.0\AndroidManifest.xml:26:22-94
 18
 19    <application
 19-->C:\Users\Rafli Travies\AndroidStudioProjects\BookingDokter\app\src\main\AndroidManifest.xml:7:5-77:19
 20        android:allowBackup="true"
 20-->C:\Users\Rafli Travies\AndroidStudioProjects\BookingDokter\app\src\main\AndroidManifest.xml:8:9-35
 21        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
-21-->[androidx.core:core:1.13.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\4d1bbb400bdc8ef49d51cdca4bfeb2f9\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
+21-->[androidx.core:core:1.13.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\da4647018f6aec5627df94bbb3f837a3\transformed\core-1.13.0\AndroidManifest.xml:28:18-86
 22        android:dataExtractionRules="@xml/data_extraction_rules"
 22-->C:\Users\Rafli Travies\AndroidStudioProjects\BookingDokter\app\src\main\AndroidManifest.xml:9:9-65
 23        android:debuggable="true"
@@ -161,68 +161,68 @@
 92-->C:\Users\Rafli Travies\AndroidStudioProjects\BookingDokter\app\src\main\AndroidManifest.xml:75:13-37
 93
 94        <provider
-94-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\6f45d69b5600f23426b1c8074fd60fa6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
+94-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\b4bedf0ade67bc8d246da571a64b76d6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:24:9-32:20
 95            android:name="androidx.startup.InitializationProvider"
-95-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\6f45d69b5600f23426b1c8074fd60fa6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
+95-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\b4bedf0ade67bc8d246da571a64b76d6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:25:13-67
 96            android:authorities="com.example.medicare.androidx-startup"
-96-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\6f45d69b5600f23426b1c8074fd60fa6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
+96-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\b4bedf0ade67bc8d246da571a64b76d6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:26:13-68
 97            android:exported="false" >
-97-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\6f45d69b5600f23426b1c8074fd60fa6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
+97-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\b4bedf0ade67bc8d246da571a64b76d6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:27:13-37
 98            <meta-data
-98-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\6f45d69b5600f23426b1c8074fd60fa6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
+98-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\b4bedf0ade67bc8d246da571a64b76d6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:29:13-31:52
 99                android:name="androidx.emoji2.text.EmojiCompatInitializer"
-99-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\6f45d69b5600f23426b1c8074fd60fa6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
+99-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\b4bedf0ade67bc8d246da571a64b76d6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:30:17-75
 100                android:value="androidx.startup" />
-100-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\6f45d69b5600f23426b1c8074fd60fa6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
+100-->[androidx.emoji2:emoji2:1.3.0] C:\Users\Rafli Travies\.gradle\caches\transforms-4\b4bedf0ade67bc8d246da571a64b76d6\transformed\jetified-emoji2-1.3.0\AndroidManifest.xml:31:17-49
 101            <meta-data
-101-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rafli Travies\.gradle\caches\transforms-4\e1da0e94700fcca2242d6c4173f6914e\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
+101-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rafli Travies\.gradle\caches\transforms-4\674b36489a811b649485153d1d6ec233\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:29:13-31:52
 102                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
-102-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rafli Travies\.gradle\caches\transforms-4\e1da0e94700fcca2242d6c4173f6914e\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
+102-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rafli Travies\.gradle\caches\transforms-4\674b36489a811b649485153d1d6ec233\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:30:17-78
 103                android:value="androidx.startup" />
-103-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rafli Travies\.gradle\caches\transforms-4\e1da0e94700fcca2242d6c4173f6914e\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
+103-->[androidx.lifecycle:lifecycle-process:2.6.2] C:\Users\Rafli Travies\.gradle\caches\transforms-4\674b36489a811b649485153d1d6ec233\transformed\jetified-lifecycle-process-2.6.2\AndroidManifest.xml:31:17-49
 104            <meta-data
-104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
+104-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:29:13-31:52
 105                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
-105-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
+105-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:30:17-85
 106                android:value="androidx.startup" />
-106-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
+106-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:31:17-49
 107        </provider>
 108
 109        <receiver
-109-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
+109-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:34:9-52:20
 110            android:name="androidx.profileinstaller.ProfileInstallReceiver"
-110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
+110-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:35:13-76
 111            android:directBootAware="false"
-111-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
+111-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:36:13-44
 112            android:enabled="true"
-112-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
+112-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:37:13-35
 113            android:exported="true"
-113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
+113-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:38:13-36
 114            android:permission="android.permission.DUMP" >
-114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
+114-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:39:13-57
 115            <intent-filter>
-115-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
+115-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:40:13-42:29
 116                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
-116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
-116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:17-91
+116-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:41:25-88
 117            </intent-filter>
 118            <intent-filter>
-118-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
+118-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:43:13-45:29
 119                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
-119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
-119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:17-85
+119-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:44:25-82
 120            </intent-filter>
 121            <intent-filter>
-121-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
+121-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:46:13-48:29
 122                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
-122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
-122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:17-88
+122-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:47:25-85
 123            </intent-filter>
 124            <intent-filter>
-124-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
+124-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:49:13-51:29
 125                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
-125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
-125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\1c76b875545aa1f62a62365a7807b895\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:17-95
+125-->[androidx.profileinstaller:profileinstaller:1.3.1] C:\Users\Rafli Travies\.gradle\caches\transforms-4\5907d0a6c3e748961c8900a132649e51\transformed\jetified-profileinstaller-1.3.1\AndroidManifest.xml:50:25-92
 126            </intent-filter>
 127        </receiver>
 128    </application>
